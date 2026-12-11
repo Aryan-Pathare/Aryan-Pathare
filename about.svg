@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="330" viewBox="0 0 820 330">
+  <style>
+    text { font-family: 'Fira Code', Consolas, 'Courier New', monospace; font-size: 15px; white-space: pre; }
+    .k { fill: #bb9af7; } .f { fill: #7aa2f7; } .s { fill: #9ece6a; } .v { fill: #7dcfff; } .o { fill: #c0caf5; } .c { fill: #e0af68; } .d { fill: #565f89; }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f0c29"/>
+      <stop offset="0.5" stop-color="#302b63"/>
+      <stop offset="1" stop-color="#24243e"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="818" height="328" rx="14" fill="url(#bg)" stroke="#7aa2f7" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="26" cy="24" r="6" fill="#ff5f56"/>
+  <circle cx="46" cy="24" r="6" fill="#ffbd2e"/>
+  <circle cx="66" cy="24" r="6" fill="#27c93f"/>
+  <text x="410" y="29" text-anchor="middle" class="d" style="font-size:13px">about_me.py</text>
+
+  <text x="28" y="70"><tspan class="k">class </tspan><tspan class="c">AryanPathare</tspan><tspan class="o">:</tspan></text>
+  <text x="28" y="96"><tspan class="o">    </tspan><tspan class="k">def </tspan><tspan class="f">__init__</tspan><tspan class="o">(</tspan><tspan class="v">self</tspan><tspan class="o">):</tspan></text>
+  <text x="28" y="122"><tspan class="o">        </tspan><tspan class="v">self</tspan><tspan class="o">.education   = </tspan><tspan class="s">"Information Technology Student @TSEC '28"</tspan></text>
+  <text x="28" y="148"><tspan class="o">        </tspan><tspan class="v">self</tspan><tspan class="o">.role        = </tspan><tspan class="s">"Full Stack Developer &amp; Aspiring AI/ML Engineer"</tspan></text>
+  <text x="28" y="174"><tspan class="o">        </tspan><tspan class="v">self</tspan><tspan class="o">.focus       = [</tspan><tspan class="s">"RAG"</tspan><tspan class="o">, </tspan><tspan class="s">"Agentic AI"</tspan><tspan class="o">, </tspan><tspan class="s">"LLMs"</tspan><tspan class="o">]</tspan></text>
+  <text x="28" y="200"><tspan class="o">        </tspan><tspan class="v">self</tspan><tspan class="o">.mindset     = </tspan><tspan class="s">"Turning complex problems into clean, simple solutions"</tspan></text>
+  <text x="28" y="226"><tspan class="o">        </tspan><tspan class="v">self</tspan><tspan class="o">.open_to     = [</tspan><tspan class="s">"Hackathons"</tspan><tspan class="o">, </tspan><tspan class="s">"Internships"</tspan><tspan class="o">, </tspan><tspan class="s">"Open Source Collaborations"</tspan><tspan class="o">]</tspan></text>
+  <text x="28" y="270"><tspan class="o">    </tspan><tspan class="k">def </tspan><tspan class="f">current_status</tspan><tspan class="o">(</tspan><tspan class="v">self</tspan><tspan class="o">):</tspan></text>
+  <text x="28" y="296"><tspan class="o">        </tspan><tspan class="k">return </tspan><tspan class="s">"Turning ideas into intelligent systems"</tspan></text>
+</svg>
